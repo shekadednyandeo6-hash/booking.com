@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --booking-primary: #003B95;
+    --booking-action: #006CE4;
+    --booking-heading: #172B6D;
+    --booking-body: #262626;
+    --booking-white: #FFFFFF;
+    --booking-surface: #F5F7FA;
+    --booking-border: #E5E7EB;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", Arial, Helvetica, sans-serif;
+    color: #262626;
+    background-color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+}

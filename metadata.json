@@ -1,0 +1,6 @@
+{
+  "name": "Booking.com",
+  "description": "Find your next stay with AI-powered trip search and curated coastal and city destinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
